@@ -1,0 +1,21 @@
+{
+  "name": "دليل طاكسي كبير المغرب",
+  "short_name": "طاكسي المغرب",
+  "description": "دليلك الشامل لمواقع محطات ووجهات الطاكسي الكبير في جميع مدن وضواحي المغرب",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#b91c1c",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

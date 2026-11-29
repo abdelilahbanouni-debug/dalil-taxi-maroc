@@ -47,7 +47,10 @@
          sm:/md:/lg: breakpoints) does the work. Safe-area vars stay (they
          resolve to 0 on desktop, harmless). Nothing else changes. */
     </style>
-  </head>
+    <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js");}</script>
+</head>
   <body>
     <div id="app-shell"><div id="root"></div></div>
     <script>
