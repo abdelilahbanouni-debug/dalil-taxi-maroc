@@ -1,0 +1,31 @@
+{
+  "collections": {
+    "stations": {
+      "create": { "by": "owner" },
+      "update": [
+        {
+          "by": "owner",
+          "fields": [
+            "cityId",
+            "cityAr",
+            "cityFr",
+            "name",
+            "area",
+            "hours",
+            "mapsQuery",
+            "note",
+            "lines",
+            "verified",
+            "publishedAt"
+          ]
+        }
+      ],
+      "delete": [{ "by": "owner" }]
+    },
+    "station_suggestions": {
+      "create": { "by": "anyone", "require": { "status": "pending" } },
+      "update": [{ "by": "owner", "fields": ["status", "stationId"] }],
+      "delete": [{ "by": "owner" }]
+    }
+  }
+}
