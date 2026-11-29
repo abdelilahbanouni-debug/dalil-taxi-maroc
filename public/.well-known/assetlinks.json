@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.dalil_taxi_maroc.twa",
+        "sha256_cert_fingerprints": ["C1:7B:A4:9B:03:E4:7E:CF:7F:79:9E:DE:79:B4:9E:39:44:50:C5:A5:99:83:29:08:30:9F:83:72:00:CF:D9:DE"]
+      }
+    }]
