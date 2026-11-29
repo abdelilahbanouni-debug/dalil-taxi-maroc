@@ -632,7 +632,7 @@ function mountApp() {
         <AccountBoundary>
           <App />
         </AccountBoundary>
-        {_WK_GAME ? null : <WhackaBadge />}
+        {_WK_GAME ? null : null}
       </ErrorBoundary>
     </React.StrictMode>,
   )
